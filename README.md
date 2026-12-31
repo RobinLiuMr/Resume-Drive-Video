@@ -2,7 +2,7 @@
 
 <img align="left" height="65vw" src="https://repository-images.githubusercontent.com/700134394/f0dedbe2-036b-4993-b4f9-1c9e60c597f7">
 
-A userscript that remembers the playback position for Google Drive videos and asks if you want to resume from where you left off. You can install the userscript by clicking this [Install Link](https://raw.githubusercontent.com/Oshanotter/Resume-Drive-Video/main/Resume-Drive-Video.user.js).
+A userscript that remembers the playback position for Google Drive videos and asks if you want to resume from where you left off. You can install the userscript by clicking this [Install Link](https://raw.githubusercontent.com/RobinLiuMr/Resume-Drive-Video/main/Resume-Drive-Video.user.js).
 
 </br>
 
@@ -10,7 +10,7 @@ A userscript that remembers the playback position for Google Drive videos and as
 > This currently has only been tested using the Violentmonkey extension for Google Chrome.
 
 > [!IMPORTANT]  
-> You must be on a direct file page, not a page inside of a Google Drive folder. For example, the URL would look something like this: https://drive.google.com/file/d/gy7xirf6tx4igbd/view
+> Starting with v1.1.0, this script works on direct file pages (including multi-account URLs like `/u/0/file/d/...`) as well as video previews opened inside Google Drive folders. Playback positions are stored per file in `localStorage` (with automatic migration from legacy `playbackPosition` cookies).
 ## Table of Contents
 
 - [Features](#features)
@@ -37,7 +37,7 @@ Make sure that you have a Userscript Engine installed.
 I use the [Violentmonkey](https://chromewebstore.google.com/detail/violentmonkey/jinjaccalgkegednnccohejagnlnfdag) extension for Chrome on desktop and the [Userscripts](https://apps.apple.com/xk/app/userscripts/id1463298887) app for Safari on iOS.  
 Then all you have to do is click the link below to install!  
 
-<kbd> <br> [Install Userscript](https://raw.githubusercontent.com/Oshanotter/Resume-Drive-Video/main/Resume-Drive-Video.user.js) <br> </kbd>
+<kbd> <br> [Install Userscript](https://raw.githubusercontent.com/RobinLiuMr/Resume-Drive-Video/main/Resume-Drive-Video.user.js) <br> </kbd>
 
 If you have any trouble installing the scripts, refer to the respective Userscript Engine's help page.
 
