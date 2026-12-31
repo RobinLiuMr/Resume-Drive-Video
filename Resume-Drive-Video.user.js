@@ -1,17 +1,20 @@
 // ==UserScript==
 // @name        Resume Drive Video
 // @description A userscript that remembers the playback position for Google Drive videos and asks if you want to resume from where you left off.
-// @version     1.1.0
+// @version     1.1.1
 // @icon        https://repository-images.githubusercontent.com/700134394/f0dedbe2-036b-4993-b4f9-1c9e60c597f7
 // @updateURL   https://raw.githubusercontent.com/RobinLiuMr/Resume-Drive-Video/main/Resume-Drive-Video.user.js
 // @downloadURL https://raw.githubusercontent.com/RobinLiuMr/Resume-Drive-Video/main/Resume-Drive-Video.user.js
-// @namespace   Oshanotter
-// @author      Max Forst
+// @namespace   Robin Liu
+// @author      Robin Liu (based on Max Forst)
+// @license     MIT
 // @match       https://drive.google.com/*
 // @match       https://youtube.googleapis.com/embed/*
 // @grant       none
 // @run-at      document-end
 // ==/UserScript==
+// Copyright (c) 2023 Max Forst
+// Copyright (c) 2026 Robin Liu
 
 (function () {
   'use strict';
